@@ -3,6 +3,7 @@ if status is-interactive
 
     fish_add_path /opt/homebrew/bin
     fish_add_path $HOME/.toolbox/bin
+    fish_add_path $HOME/go/bin
     # fish_add_path $HOME/.rbenv/bin
     # fish_add_path $HOME/.cargo/bin
     # fish_add_path $HOME/.local/bin
@@ -10,6 +11,9 @@ if status is-interactive
 
     # TODO mise
     # TODO vi mode
+    set -U GO111MODULE on
+    set -U GOPRIVATE *
+    set -U GOPROXY direct
 
         # brazil
     alias bb="brazil-build"
