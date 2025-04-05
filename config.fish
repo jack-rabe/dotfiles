@@ -11,9 +11,9 @@ if status is-interactive
 
     # TODO mise
     # TODO vi mode
-    set -U GO111MODULE on
-    set -U GOPRIVATE *
-    set -U GOPROXY direct
+    set -Ux GO111MODULE on
+    set -Ux GOPRIVATE *
+    set -Ux GOPROXY direct
 
         # brazil
     alias bb="brazil-build"
