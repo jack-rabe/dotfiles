@@ -1,9 +1,11 @@
 if status is-interactive
     set fish_cursor_insert line
 
-    fish_add_path /opt/homebrew/bin
     fish_add_path $HOME/.toolbox/bin
+    fish_add_path /opt/homebrew/bin
     fish_add_path $HOME/go/bin
+
+    fish_add_path /opt/homebrew/opt/curl/bin # do i need this? make homebrew curl default
     # fish_add_path $HOME/.rbenv/bin
     # fish_add_path $HOME/.cargo/bin
     # fish_add_path $HOME/.local/bin
@@ -15,7 +17,9 @@ if status is-interactive
     set -Ux GOPRIVATE *
     set -Ux GOPROXY direct
 
-        # brazil
+    set -Ux DEV_ACCOUNT_ID 727646497699
+
+    # brazil
     alias bb="brazil-build"
     alias bba="bb apollo-pkg"
     alias bbc="bb clean"
@@ -70,7 +74,7 @@ if status is-interactive
     # brazil workspace commands
     alias bwc="brazil ws clean"
     alias wbwc="wrongcommandfail"
-    alias bws="brazil ws show"
+    alias bws="brazil ws"
     alias bwm="brazil ws --sync --metadata"
     alias bsw="brazil setup platform-support"
     alias bpo="brazil ws use --platform"
@@ -83,3 +87,11 @@ if status is-interactive
 
     fish_vi_key_bindings
 end
+
+string match -q "$TERM_PROGRAM" "kiro" and . (kiro --locate-shell-integration-path fish)
+
+# Added by AIM CLI
+# set -gx PATH "$HOME/.aim/mcp-servers" $PATH
+
+# Added by AIM CLI
+set -gx PATH "$HOME/.aim/mcp-servers" $PATH

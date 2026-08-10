@@ -121,10 +121,10 @@ automatically-unhide-macos-hidden-apps = false
     alt-equal = 'resize smart +50'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace
-    alt-1 = 'workspace 1'
-    alt-2 = 'workspace 2'
-    alt-3 = 'workspace 3'
-    alt-4 = 'workspace 4'
+    ctrl-1 = 'workspace 1'
+    ctrl-2 = 'workspace 2'
+    ctrl-3 = 'workspace 3'
+    ctrl-4 = 'workspace 4'
     alt-5 = 'workspace 5'
     alt-6 = 'workspace 6'
     alt-7 = 'workspace 7'
@@ -154,10 +154,10 @@ automatically-unhide-macos-hidden-apps = false
     alt-z = 'workspace Z'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
-    ctrl-alt-shift-1 = 'move-node-to-workspace 1'
-    ctrl-alt-shift-2 = 'move-node-to-workspace 2'
-    ctrl-alt-shift-3 = 'move-node-to-workspace 3'
-    ctrl-alt-shift-4 = 'move-node-to-workspace 4'
+    ctrl-f1 = 'move-node-to-workspace 1'
+    ctrl-f2 = 'move-node-to-workspace 2'
+    ctrl-f3 = 'move-node-to-workspace 3'
+    ctrl-f4 = 'move-node-to-workspace 4'
     ctrl-alt-shift-5 = 'move-node-to-workspace 5'
     ctrl-alt-shift-6 = 'move-node-to-workspace 6'
     ctrl-alt-shift-7 = 'move-node-to-workspace 7'
